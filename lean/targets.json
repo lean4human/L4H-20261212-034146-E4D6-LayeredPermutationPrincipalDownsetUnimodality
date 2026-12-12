@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-034146-E4D6-LayeredPermutationPrincipalDownsetUnimodality",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For a layered permutation $\\pi$ of length $n$, its principal downset consists of all permutations $\\sigma$ with $\\sigma\\preceq\\pi$. Let $a_r$ be the number of distinct permutations of length $r$ in this downset, for $0\\le r\\le n$.\n\nFor every such $\\pi$, does there exist an index $m$ with $0\\le m\\le n$ such that\n\n$$a_0\\le a_1\\le\\cdots\\le a_m\\ge\\cdots\\ge a_n\\,?$$",
+          "title": "Rank unimodality of principal downsets of layered permutations",
+          "value": "The conjecture asks whether the number of distinct patterns by length always has a single weak peak for a layered permutation. Layer sizes give an equivalent rank-enumeration question in generalized subword order."
+        },
+        "zh": {
+          "statement": "设 $\\pi$ 是长度为 $n$ 的层状置换。其主下降理想由所有满足 $\\sigma\\preceq\\pi$ 的置换 $\\sigma$ 构成。对 $0\\le r\\le n$，令 $a_r$ 为这个理想中长度为 $r$ 的不同置换的个数。\n\n对每个这样的 $\\pi$，是否都存在下标 $m$，满足 $0\\le m\\le n$，且\n\n$$a_0\\le a_1\\le\\cdots\\le a_m\\ge\\cdots\\ge a_n\\,?$$",
+          "title": "层状置换主下降理想的秩单峰性",
+          "value": "本猜想考察每个层状置换所包含的不同模式按长度计数后，所得序列是否总是弱单峰。按层长编码可将它等价地表为广义子词序中的秩枚举问题。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Vincent Vatter"
+        ],
+        "locator": "Vatter's second arXiv version, page seven, Conjecture Two dot Six, the concluding sentence on layered permutations.",
+        "path": "README.md",
+        "prior_credit": "Vincent Vatter stated the conjecture in the cited version and traces the equal-layer case to his 2007 question to Bruce E. Sagan. Sagan proved rank unimodality in the componentwise order on compositions. Vatter uses this theorem to prove the case of weakly increasing or weakly decreasing layer sizes in Corollary Two dot Five. Michael Albert and Vincent Vatter performed the bounded verification reported after the conjecture.",
+        "revision": "b33569e78d8060fac47a6d945931b8c673a6132f",
+        "sha256": "dbb965b8b668d73d4a2cf22325b9c11821bb421712e3ed83bce18ec28e5a22de"
+      },
+      "state": "preparing",
+      "target_digest": "27608e7209d13f9f203e064992cea7c10082b3431e6df8428a8286a7e51e0257"
+    }
+  }
 }
